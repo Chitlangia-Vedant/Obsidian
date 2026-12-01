@@ -87,3 +87,60 @@ The standard formula:
 ```
 delay = min(max_backoff, initial * 2^attempt) + random_jitter
 ```
+
+Without backoff, a downstream outage triggers a retry storm that makes the outage worse. 
+Without jitter, thousands of jobs retry at the same instant. 
+After the budget is exhausted, the job moves to a **dead-letter queue** with its error context, which is an operational tool for inspection, alerting, and controlled replay after a fix, not a trash can. 
+Watch for **poison jobs**: a malformed input that fails identically every attempt should be classified non-retryable early rather than burning through the full retry budget.
+
+For every failed attempt, define the error classification, backoff, retry budget, dead-letter behavior, and replay path.
+
+# Scheduling and delayed work
+Many jobs should run later rather than immediately, including reminders, webhook retries, daily reports, cleanup jobs, and billing cycles. This is the scheduling part of the pattern. 
+
+The simplest model is a **run-at timestamp**. Set `available_at` in the future, and workers only take jobs where `available_at <= now()`. Delay queues can implement short delays, but long-term schedules need a durable database record.
+
+For recurring work, separate _what should run_ from _one execution of it_. 
+A **JobDefinition** holds the job type, payload, cron expression, timezone, `next_fire_at`, retry policy, and enabled flag. 
+A **JobRun** is one concrete execution with its own status, attempts, timestamps, and result. The scheduler scans for due definitions in small fixed-size batches, creates a run, enqueues it, and advances `next_fire_at`. It decides when; workers decide how.
+
+Two scheduler instances may scan the same due job. Leader election helps but can split-brain, so the data model should make duplicates harmless:
+```SQL
+INSERT INTO job_runs (job_definition_id, scheduled_at, status)
+VALUES (?, ?, 'queued')
+ON CONFLICT (job_definition_id, scheduled_at) DO NOTHING;
+```
+
+The unique constraint on `(job_definition_id, scheduled_at)` turns duplicate materialization attempts into no-ops. We also need a policy for schedules missed during an outage. **Catch up** by creating every missed run for billing, **skip** to the next future run for cache cleanup, or **coalesce** the gap into one run for metrics aggregation.
+
+# Worker scaling
+The API creates jobs and the scheduler makes them ready, but the worker fleet determines whether work actually gets done on time.
+
+**Pull, not push.** Default to workers pulling when they have capacity: natural backpressure, easy horizontal scaling, and crashed workers simply stop pulling. Push (a dispatcher assigning work) only wins when you need specialized placement.
+
+**Size by throughput, not queue depth.** A thousand ten-millisecond jobs and a thousand ten-minute jobs are different worlds.
+
+Approximate instead:
+
+```
+required_concurrency ≈ arrival_rate × avg_runtime × retry_factor × headroom e.g. 500 jobs/sec × 2s × 1.3 ≈ 1,300 concurrent executions
+```
+
+**Autoscale on oldest-job age.** The age of the oldest ready job, or equivalently p95 job-start latency, measures user impact more directly than queue depth. Scale up when that age crosses a threshold. Scale down only after the backlog remains low and workers stay underutilized for a sustained period.
+
+**Separate pools by job type.** One pool for everything lets video transcoding starve password-reset emails. Separate pools get their own instance types, autoscaling policies, timeouts, rate limits, and deploy cadence.
+
+**Per-tenant fairness.** One tenant submitting 10 million indexing jobs must not delay another tenant's password-reset email. Use per-tenant concurrency caps, weighted fair scheduling, or tenant-level token buckets. Track oldest-job age per tenant rather than only across the whole fleet.
+
+**Respect downstream rate limits.** Workers call email providers, payment APIs, webhook endpoints, and LLM services. Respect downstream capacity with per-provider token buckets, max in-flight caps, circuit breakers, and `Retry-After` handling. For webhook delivery this is the whole game: one customer's 429ing endpoint should slow that customer's jobs, not the platform.
+
+# A practical design sequence
+
+1. Identify which work leaves the request path.
+2. The API persists job metadata and returns a `job_id`.
+3. A queue or job table dispatches ready work; the scheduler handles run-at and cron.
+4. Workers pull, claim leases, heartbeat, and write progress and terminal status.
+5. Retry transient failures with backoff and jitter under a budget; DLQ the rest.
+6. Make handlers idempotent and dedupe at creation.
+7. Scale on oldest-job-age, separate pools, and enforce tenant fairness.
+8. Expose a status API and operator controls (pause, replay, cancel).
