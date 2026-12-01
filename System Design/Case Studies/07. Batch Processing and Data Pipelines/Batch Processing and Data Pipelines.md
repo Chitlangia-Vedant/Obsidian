@@ -29,4 +29,22 @@ A fraud model may need results within seconds, while a finance report only needs
 
 Second, decide **where the source of truth lives**. Keep an immutable log or data lake of raw events and treat downstream tables as derived, rebuildable data. If a bug corrupts an aggregate, we can correct the logic and replay the raw input.
 
-# 
+# Anatomy of a pipeline
+
+```mermaid
+flowchart LR
+    A["① Ingest"] --> B(["② Buffer"])
+    B --> C["③ Process"]
+    C --> D[("④ Lake +<br/>warehouse")]
+    D --> E["⑤ Serve"]
+```
+
+Stages
+
+1. **Ingestion.** Events arrive from clients and services through SDKs or log shippers, or from databases through change data capture, which tails the database write log. Keep endpoints simple and durable: validate lightly, add metadata, and append to the buffer.
+2. **Buffer.** A distributed log (Kafka-style) that absorbs spikes, decouples producers from consumers, and provides replay via consumer offsets. Retention defines the reprocessing window before falling back to the lake.
+3. **Processing.** Parallel workers partition data by key. Stateless transforms such as parsing, filtering, and enrichment scale easily. Stateful operations such as joins, aggregations, and deduplication require a shuffle between workers, which adds network cost and exposes skew.
+4. **Storage.** The lake holds raw and transformed data as columnar files (Parquet) partitioned by time; aggregates land in a warehouse or OLAP store for interactive slicing.
+5. **Serving.** Dashboards and APIs read precomputed rollups, never raw events. Metrics systems downsample by age: raw for a day, 1-minute for a month, 1-hour for years.
+
+# Event time and processing time

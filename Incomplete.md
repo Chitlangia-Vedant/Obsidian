@@ -3,7 +3,7 @@
 - [ ] Cardinality
 # SD (Case Study)
 - [ ] Design Webhook Delivery
-- [ ] Async Jobs & Workers
+- [x] Async Jobs & Workers
 - [ ] Batch Processing and Data Pipelines
 - [ ] Agentic AI Architectures
 

@@ -94,7 +94,6 @@ After the budget is exhausted, the job moves to a **dead-letter queue** with its
 Watch for **poison jobs**: a malformed input that fails identically every attempt should be classified non-retryable early rather than burning through the full retry budget.
 
 For every failed attempt, define the error classification, backoff, retry budget, dead-letter behavior, and replay path.
-
 # Scheduling and delayed work
 Many jobs should run later rather than immediately, including reminders, webhook retries, daily reports, cleanup jobs, and billing cycles. This is the scheduling part of the pattern. 
 
