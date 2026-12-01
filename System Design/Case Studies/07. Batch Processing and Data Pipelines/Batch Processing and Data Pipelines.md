@@ -54,7 +54,6 @@ Stream aggregations operate over tumbling, sliding, or session-based windows. We
 If you use event time, you face a question that has no perfect answer: when do you stop waiting? Say you're counting events in the 2:00 to 2:05 window. At 2:05 some of those events are still in transit, so closing the window immediately undercounts, and waiting forever never produces a result.
 
 Use a **watermark**, a heuristic estimate that the pipeline has probably received every event up to time T. The watermark closes and emits a window. Events that arrive afterward need an explicit policy: drop them or publish a correction, which requires downstream consumers to accept updated results.
-
 # Getting correct results from repeated work
 Workers crash mid-batch and streams replay from checkpoints, so the default everywhere is at-least-once delivery: some input _will_ be processed twice. There are two honest ways to still get correct results.
 
@@ -62,7 +61,6 @@ Workers crash mid-batch and streams replay from checkpoints, so the default ever
 - **Transactional sinks.** Engine checkpoints plus transactional writes give you effective exactly-once, but only inside the framework's boundary. The moment you write to an external system, you're back to needing idempotency.
 
 In practice, exactly-once processing means at-least-once delivery combined with idempotent effects.
-
 # Running pipelines in production
 **Orchestration.** Batch pipelines are DAGs of dependent jobs ("sessionize after ingest completes, aggregate after sessionize") run by a scheduler that owns retries, dependency gating, SLAs ("daily revenue ready by 6am"), and alerting.
 
