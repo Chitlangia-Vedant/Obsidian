@@ -1,5 +1,4 @@
 Table of Content
-
 - [Components](#components)
 - [Types of Computer Graphics](#types-of-computer-graphics)
 	- [Raster Graphics](#raster-graphics)
@@ -15,19 +14,19 @@ Table of Content
 		- [Algorithm](#algorithm)
 		- [Advantages of DDA (Digital Differential Analyzer) Algorithm](#advantages-of-dda-digital-differential-analyzer-algorithm)
 		- [Disadvantages of DDA Algorithm](#disadvantages-of-dda-algorithm)
+		- [Example](#example)
 	- [Bresenham's Line Drawing Algorithm](#bresenhams-line-drawing-algorithm)
 		- [Why is Bresenham's Algorithm Used?](#why-is-bresenhams-algorithm-used)
 		- [Working Principle](#working-principle)
 		- [Advantages](#advantages)
 		- [Disadvantages](#disadvantages)
+		- [Example](#example)
 	- [Midpoint Line Drawing Algorithm](#midpoint-line-drawing-algorithm)
 		- [Basic Idea](#basic-idea)
 		- [Steps of the Algorithm (Slope $0 \le m \le 1$)](#steps-of-the-algorithm-slope-0-%5Cle-m-%5Cle-1)
 		- [Advantages](#advantages)
 		- [Disadvantages](#disadvantages)
-	- [Digital Differential Analyzer (DDA) Algorithm](#digital-differential-analyzer-dda-algorithm)
-	- [Bresenham's Line Drawing Algorithm](#bresenhams-line-drawing-algorithm)
-	- [Midpoint Line Drawing Algorithm](#midpoint-line-drawing-algorithm)
+		- [Example](#example)
 	- [Comparison](#comparison)
 - [Circle Drawing Algorithm](#circle-drawing-algorithm)
 	- [Why Do We Need a Circle Drawing Algorithm?](#why-do-we-need-a-circle-drawing-algorithm)
@@ -53,7 +52,6 @@ Table of Content
 		- [Why only one-eighth of the circle?](#why-only-one-eighth-of-the-circle)
 		- [How it works](#how-it-works)
 	- [Comparison](#comparison)
-
 # Components
 - Computer
 - Graphics Software
@@ -202,6 +200,14 @@ The **DDA algorithm** is an incremental scan conversion algorithm that calculate
 2. **Rounding errors** – Floating-point calculations require rounding, which can cause small inaccuracies in the plotted line.
 3. **Less efficient** – It performs more computations than Bresenham's Line Algorithm.
 4. **Accumulated error** – Repeated addition of fractional values can introduce cumulative errors over long lines.
+### Example
+* **Example:** Start $(1, 1)$ to End $(10, 6)$ ($\Delta x = 9$, $\Delta y = 5$, $m = 0.55$)
+* **Progression:** $(1, 1) \rightarrow (11, 1.55) \rightarrow (12, 2.11)$ – rounded to pixels
+* **Characteristics:**
+  * Uses Floating-Point Arithmetic
+  * Simple to Implement
+  * Slower due to rounding operations
+  * Increments by $\Delta x$ and $\Delta y$
 
 ## Bresenham's Line Drawing Algorithm
 
@@ -250,6 +256,14 @@ For the case where **$0 \le \text{slope} \le 1$**:
 * The basic version works directly for lines with slope between **0 and 1**.
 * Extra logic is needed for other slopes.
 
+### Example
+* **Example:** Start $(1, 1)$ to End $(10, 6)$ (compares distances $d_1, d_2$ to select integer pixel coordinates)
+* **Characteristics:**
+  * Uses Only Integer Arithmetic
+  * Very Efficient and Fast
+  * Avoids Floating-Point calculations
+  * Chooses pixel based on error accumulation (decision variable $d$)
+
 ## Midpoint Line Drawing Algorithm
 
 The **Midpoint Line Drawing Algorithm** is used to draw a straight line on a computer screen by selecting the pixel that is **closest to the actual line**. Instead of checking every possible pixel, it checks the **midpoint** between two candidate pixels to decide which one is closer to the line. Like Bresenham's algorithm, it uses **integer arithmetic**, so it is fast and efficient.
@@ -296,28 +310,7 @@ If the midpoint lies **above the line**, choose **E**.
 
 * The basic algorithm is designed for slopes between **0 and 1**.
 * Additional logic is needed for steep or negative slopes.
-
-## Digital Differential Analyzer (DDA) Algorithm
-
-* **Example:** Start $(1, 1)$ to End $(10, 6)$ ($\Delta x = 9$, $\Delta y = 5$, $m = 0.55$)
-* **Progression:** $(1, 1) \rightarrow (11, 1.55) \rightarrow (12, 2.11)$ – rounded to pixels
-* **Characteristics:**
-  * Uses Floating-Point Arithmetic
-  * Simple to Implement
-  * Slower due to rounding operations
-  * Increments by $\Delta x$ and $\Delta y$
-
-## Bresenham's Line Drawing Algorithm
-
-* **Example:** Start $(1, 1)$ to End $(10, 6)$ (compares distances $d_1, d_2$ to select integer pixel coordinates)
-* **Characteristics:**
-  * Uses Only Integer Arithmetic
-  * Very Efficient and Fast
-  * Avoids Floating-Point calculations
-  * Chooses pixel based on error accumulation (decision variable $d$)
-
-## Midpoint Line Drawing Algorithm
-
+### Example
 * **Example:** Start $(1, 1)$ to End $(10, 6)$ (evaluates midpoint $M(x_i + 1, y_i + 0.5)$ between $E(x_i + 1, y_i)$ and $NE(x_i + 1, y_i + 1)$)
 * **Characteristics:**
   * Uses Integer Arithmetic
