@@ -1,3 +1,59 @@
+Table of Content
+
+- [Components](#components)
+- [Types of Computer Graphics](#types-of-computer-graphics)
+	- [Raster Graphics](#raster-graphics)
+	- [Vector Graphics](#vector-graphics)
+- [Digital Media Workflow](#digital-media-workflow)
+- [Adaptive Bitrate Streaming](#adaptive-bitrate-streaming)
+	- [Working of Adaptive Bitrate Streaming](#working-of-adaptive-bitrate-streaming)
+- [Colour System](#colour-system)
+- [Graphics Pipeline](#graphics-pipeline)
+- [Visual Communication](#visual-communication)
+- [Drawing Algorithms](#drawing-algorithms)
+	- [Digital Differential Analyzer (DDA) Algorithm](#digital-differential-analyzer-dda-algorithm)
+		- [Algorithm](#algorithm)
+		- [Advantages of DDA (Digital Differential Analyzer) Algorithm](#advantages-of-dda-digital-differential-analyzer-algorithm)
+		- [Disadvantages of DDA Algorithm](#disadvantages-of-dda-algorithm)
+	- [Bresenham's Line Drawing Algorithm](#bresenhams-line-drawing-algorithm)
+		- [Why is Bresenham's Algorithm Used?](#why-is-bresenhams-algorithm-used)
+		- [Working Principle](#working-principle)
+		- [Advantages](#advantages)
+		- [Disadvantages](#disadvantages)
+	- [Midpoint Line Drawing Algorithm](#midpoint-line-drawing-algorithm)
+		- [Basic Idea](#basic-idea)
+		- [Steps of the Algorithm (Slope $0 \le m \le 1$)](#steps-of-the-algorithm-slope-0-%5Cle-m-%5Cle-1)
+		- [Advantages](#advantages)
+		- [Disadvantages](#disadvantages)
+	- [Digital Differential Analyzer (DDA) Algorithm](#digital-differential-analyzer-dda-algorithm)
+	- [Bresenham's Line Drawing Algorithm](#bresenhams-line-drawing-algorithm)
+	- [Midpoint Line Drawing Algorithm](#midpoint-line-drawing-algorithm)
+	- [Comparison](#comparison)
+- [Circle Drawing Algorithm](#circle-drawing-algorithm)
+	- [Why Do We Need a Circle Drawing Algorithm?](#why-do-we-need-a-circle-drawing-algorithm)
+	- [Types of Circle Drawing Algorithms](#types-of-circle-drawing-algorithms)
+	- [1. Polynomial Method (Equation Method)](#1-polynomial-method-equation-method)
+		- [Basic Idea](#basic-idea)
+		- [How Does the Algorithm Work?](#how-does-the-algorithm-work)
+		- [Advantages](#advantages)
+		- [Disadvantages](#disadvantages)
+	- [Trigonometric Method for Circle Drawing](#trigonometric-method-for-circle-drawing)
+		- [Basic Idea](#basic-idea)
+		- [Step-by-Step Algorithm](#step-by-step-algorithm)
+		- [Advantages](#advantages)
+		- [Disadvantages](#disadvantages)
+	- [Bresenham Circle Drawing Algorithm](#bresenham-circle-drawing-algorithm)
+		- [Why Do We Need Bresenham Circle Algorithm?](#why-do-we-need-bresenham-circle-algorithm)
+		- [Steps of the Algorithm](#steps-of-the-algorithm)
+		- [Pseudocode](#pseudocode)
+		- [Advantages](#advantages)
+		- [Disadvantages](#disadvantages)
+	- [Midpoint Circle Algorithm](#midpoint-circle-algorithm)
+		- [Basic Idea](#basic-idea)
+		- [Why only one-eighth of the circle?](#why-only-one-eighth-of-the-circle)
+		- [How it works](#how-it-works)
+	- [Comparison](#comparison)
+
 # Components
 - Computer
 - Graphics Software
@@ -423,7 +479,7 @@ Where:
 * Rounding floating-point values to pixel positions may cause small inaccuracies.
 * Not preferred for real-time graphics or game rendering.
 
-# Bresenham Circle Drawing Algorithm
+## Bresenham Circle Drawing Algorithm
 
 **Bresenham Circle Drawing Algorithm** is an efficient algorithm used in computer graphics to draw a circle using **only integer arithmetic (addition and subtraction)**. It avoids slow operations such as square roots, multiplication, division, and trigonometric functions.
 
@@ -487,7 +543,7 @@ while x <= y
 * Mainly used for circles; other curves require different algorithms.
 * On low-resolution displays, the circle edges may still appear slightly jagged because pixels are square.
 
-# Midpoint Circle Algorithm
+## Midpoint Circle Algorithm
 
 The **Midpoint Circle Algorithm** is one of the **fastest and most widely used algorithms** in computer graphics for drawing a circle on a raster (pixel-based) display. It was developed as an improvement over the **Polynomial** and **Trigonometric** methods because it uses **only integer arithmetic (addition and subtraction)** instead of square roots and trigonometric functions.
 
