@@ -1,57 +1,3 @@
-Table of Content
-- [Components](#components)
-- [Types of Computer Graphics](#types-of-computer-graphics)
-	- [Raster Graphics](#raster-graphics)
-	- [Vector Graphics](#vector-graphics)
-- [Digital Media Workflow](#digital-media-workflow)
-- [Adaptive Bitrate Streaming](#adaptive-bitrate-streaming)
-	- [Working of Adaptive Bitrate Streaming](#working-of-adaptive-bitrate-streaming)
-- [Colour System](#colour-system)
-- [Graphics Pipeline](#graphics-pipeline)
-- [Visual Communication](#visual-communication)
-- [Drawing Algorithms](#drawing-algorithms)
-	- [Digital Differential Analyzer (DDA) Algorithm](#digital-differential-analyzer-dda-algorithm)
-		- [Algorithm](#algorithm)
-		- [Advantages of DDA (Digital Differential Analyzer) Algorithm](#advantages-of-dda-digital-differential-analyzer-algorithm)
-		- [Disadvantages of DDA Algorithm](#disadvantages-of-dda-algorithm)
-		- [Example](#example)
-	- [Bresenham's Line Drawing Algorithm](#bresenhams-line-drawing-algorithm)
-		- [Why is Bresenham's Algorithm Used?](#why-is-bresenhams-algorithm-used)
-		- [Working Principle](#working-principle)
-		- [Advantages](#advantages)
-		- [Disadvantages](#disadvantages)
-		- [Example](#example)
-	- [Midpoint Line Drawing Algorithm](#midpoint-line-drawing-algorithm)
-		- [Basic Idea](#basic-idea)
-		- [Steps of the Algorithm (Slope $0 \le m \le 1$)](#steps-of-the-algorithm-slope-0-%5Cle-m-%5Cle-1)
-		- [Advantages](#advantages)
-		- [Disadvantages](#disadvantages)
-		- [Example](#example)
-	- [Comparison](#comparison)
-- [Circle Drawing Algorithm](#circle-drawing-algorithm)
-	- [Why Do We Need a Circle Drawing Algorithm?](#why-do-we-need-a-circle-drawing-algorithm)
-	- [Types of Circle Drawing Algorithms](#types-of-circle-drawing-algorithms)
-	- [1. Polynomial Method (Equation Method)](#1-polynomial-method-equation-method)
-		- [Basic Idea](#basic-idea)
-		- [How Does the Algorithm Work?](#how-does-the-algorithm-work)
-		- [Advantages](#advantages)
-		- [Disadvantages](#disadvantages)
-	- [Trigonometric Method for Circle Drawing](#trigonometric-method-for-circle-drawing)
-		- [Basic Idea](#basic-idea)
-		- [Step-by-Step Algorithm](#step-by-step-algorithm)
-		- [Advantages](#advantages)
-		- [Disadvantages](#disadvantages)
-	- [Bresenham Circle Drawing Algorithm](#bresenham-circle-drawing-algorithm)
-		- [Why Do We Need Bresenham Circle Algorithm?](#why-do-we-need-bresenham-circle-algorithm)
-		- [Steps of the Algorithm](#steps-of-the-algorithm)
-		- [Pseudocode](#pseudocode)
-		- [Advantages](#advantages)
-		- [Disadvantages](#disadvantages)
-	- [Midpoint Circle Algorithm](#midpoint-circle-algorithm)
-		- [Basic Idea](#basic-idea)
-		- [Why only one-eighth of the circle?](#why-only-one-eighth-of-the-circle)
-		- [How it works](#how-it-works)
-	- [Comparison](#comparison)
 # Components
 - Computer
 - Graphics Software
@@ -610,3 +556,182 @@ Then repeat:
 | **Trigonometric Method** | Uses $x = r \cos \theta$ and $y = r \sin \theta$ | Sin and Cos calculations | Slow | Very good | CAD software, simulations, animation |
 | **Bresenham Circle Algorithm** | Uses integer calculations to choose the nearest pixel | Addition and subtraction only | Fast | High | Computer graphics, games, old graphics systems |
 | **Midpoint Circle Algorithm** | Checks the midpoint to decide the next pixel | Integer calculations only | Very Fast | High | Modern graphics systems, games, GUI design |
+# Polygon Filling Techniques
+
+## What is Polygon Filling?
+
+A **polygon** is a closed shape made by joining three or more straight lines.
+
+Examples of polygons:
+
+* Triangle
+* Rectangle
+* Pentagon
+* Hexagon
+
+After drawing only the boundary of a polygon, the inside remains empty.
+
+**Polygon Filling** is the process of **coloring or filling the inside area of a polygon**.
+
+**Polygon Filling is the process of coloring all the pixels inside a closed polygon while leaving the outside pixels unchanged.**
+
+## Types of Polygon Filling Techniques
+
+There are three main polygon filling techniques:
+
+1. **Scan-Line Fill Algorithm**
+2. **Boundary Fill Algorithm**
+3. **Flood Fill Algorithm**
+
+---
+
+## 1. Scan-Line Fill Algorithm
+
+The **Scan-Line Fill Algorithm** fills a polygon **one horizontal line (scan line) at a time**. Instead of checking every pixel individually, it fills the pixels **between the left and right edges** of the polygon on each scan line. It is one of the **fastest and most commonly used** polygon filling methods.
+
+### Basic Idea
+Imagine moving a ruler from the **top** of a polygon to the **bottom**. For every horizontal line:
+1. Find where the line enters the polygon.
+2. Find where it leaves the polygon.
+3. Fill all pixels between these two points.
+
+### Algorithm Steps
+1. **Define Polygon:** Store edges and build the Active Edge Table.
+2. **Find Min/Max Y:** Determine the vertical scan range.
+3. **Iterate Scan Lines:** Move the scan line from $Y_{\min}$ to $Y_{\max}$.
+4. **Intersect Scan Line with Edges:** Find the $X$-intersections along the current scan line.
+5. **Sort Intersections:** Order the intersection points by $X$-coordinate.
+6. **Fill Spans:** Shade pixels between pairs of intersections (e.g., on scan line $Y = 5$, entering at $P_1(3, 5)$ and leaving at $P_2(8, 5)$ fills pixels $(3, 5), (4, 5), \dots, (8, 5)$).
+
+### Advantages
+* Very fast.
+* Efficient for large polygons.
+* Requires less memory.
+* Used in computer graphics hardware.
+* Suitable for games and CAD software.
+
+### Disadvantages
+* More difficult to implement.
+* Requires careful handling of vertices.
+
+### Applications
+* **Computer Graphics:** Filling 2D and 3D shapes.
+* **Video Games:** Rendering game objects.
+
+---
+
+## 2. Boundary Fill Algorithm
+
+The **Boundary Fill Algorithm** starts from a point inside the polygon and continues filling pixels **until it reaches the boundary color**.
+
+### Basic Idea
+Imagine pouring water inside a closed container. The water spreads everywhere until it touches the walls.
+* **Water** = Fill color
+* **Container wall** = Boundary color
+
+### Algorithm Steps
+1. Select a point inside the polygon.
+2. Check whether it is the boundary color.
+3. If not, fill the pixel.
+4. Move to neighboring pixels.
+5. Repeat until the boundary is reached.
+
+### Advantages
+* Simple to understand.
+* Easy to implement.
+* Works well for closed polygons.
+
+### Disadvantages
+* The boundary must be completely closed.
+* Slower than Scan-Line Fill.
+* May use more memory for large regions.
+
+---
+
+## 3. Flood Fill Algorithm
+
+The **Flood Fill Algorithm** fills **all connected pixels that have the same color**. It does **not stop because of a boundary color**; instead, it stops when the neighboring pixels have a different color. This is the algorithm used in the **Paint Bucket Tool** of many drawing programs.
+
+### Basic Idea
+Imagine spilling ink on white paper. The ink spreads to every connected white area but stops where another color begins.
+
+### Algorithm Steps
+1. Select a starting pixel.
+2. Save its original color.
+3. Replace it with the new color.
+4. Check neighboring pixels.
+5. Continue until no connected pixels of the original color remain.
+
+### Real-Life Example
+Suppose you have a white wall with a blue door. When you paint the wall, only the connected white area changes color while the blue door remains unchanged.
+
+### Advantages
+* Very easy to implement.
+* Works well in paint programs.
+* Suitable for connected regions.
+
+### Disadvantages
+* Slower for very large images.
+* Consumes more memory due to recursive or stack-based processing.
+
+---
+
+## Comparison of Polygon Filling Techniques
+
+| Feature | Scan-Line Fill | Boundary Fill | Flood Fill |
+| :--- | :--- | :--- | :--- |
+| **Filling Method** | Fills between edge intersections on each horizontal scan line | Fills until the boundary color is reached | Fills all connected pixels of the same color |
+| **Starting Point Required** | No | Yes | Yes |
+| **Boundary Color Needed** | No | Yes | No |
+| **Speed** | Very Fast | Medium | Medium |
+| **Memory Usage** | Low | Medium | Medium to High |
+| **Best Applications** | Games, CAD, Graphics Rendering | Closed Shapes | Paint and Image Editing Software |
+# Windowing and Clipping
+
+When drawing graphics on a computer screen, sometimes we do **not want to display the entire image**. Instead, we display only a selected part of it using **Windowing** and **Clipping**.
+
+These techniques are widely used in:
+* Computer Graphics
+* CAD Software
+* GIS (Maps)
+* Video Games
+* Mobile Applications
+* Animation
+
+---
+
+## 1. What is Windowing?
+
+**Windowing is the process of selecting a specific rectangular area of a larger image or scene that we want to display.**
+
+* **Example:** A window acts like a camera or a frame through which we view only a selected part of a large picture.
+
+## 2. What is Clipping?
+
+**Clipping is the process of removing the parts of graphical objects that lie outside the selected window while keeping the parts inside the window.**
+
+* **In simple words:** Clipping cuts away everything outside the window.
+
+---
+
+## 3. Difference Between Windowing and Clipping
+
+| Feature | Windowing | Clipping |
+| :--- | :--- | :--- |
+| **Purpose** | Selects the viewing area | Removes objects outside the viewing area |
+| **Operation** | Defines the visible region | Cuts unwanted portions |
+| **Changes Original Object** | No (does not remove objects) | Yes (removes invisible portions; only the visible portion is displayed) |
+| **Order / Used Before** | First step (used before clipping) | Second step (used before display) |
+| **Example** | Choosing a camera frame | Cropping a photograph |
+
+---
+
+## 4. Types of Clipping
+
+Clipping determines which parts of graphic elements are visible within a defined viewport or window. There are **five major clipping techniques**:
+
+1. **Point Clipping:** Keeps only points that lie *inside* the defined clipping window and discards points outside.
+2. **Line Clipping:** Trims lines that intersect the clipping window, keeping only the portions *inside*. Lines entirely outside are discarded.
+3. **Polygon Clipping:** Clips a polygon against a clipping window. Only the area of the polygon *inside* the window is retained, creating new polygons if necessary.
+4. **Curve Clipping:** Clips parametric curves (e.g., Bézier, spline) against a clipping window. Only the curve segments *inside* are retained.
+5. **Text Clipping:** Clips text against a clipping window. Characters or words partially outside are either completely removed or partially hidden (trimmed), depending on the implementation.

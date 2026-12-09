@@ -1,6 +1,3 @@
-# Fundamentals of Computer Graphics — Unit III
-
-This comprehensive guide covers the visual communication principles (color psychology, branding, and graphic design) and core 3D computer graphics concepts (coordinate systems, geometric transformations, rendering pipelines, 3D modeling, and virtual camera viewing) presented in Unit III, including all visual diagrams, infographics, and worked numerical examples.
 ## 1. Color Psychology & Front-of-Pack Labelling (FOPL)
 
 **Color psychology** studies how different colors influence human emotions, perceptions, attention, and purchasing behavior. Because consumers make rapid decisions while shopping, colors communicate product attributes in marketing, packaging, UI design, and **Front-of-Pack Nutrition Labelling (FOPL)** before text is read.
@@ -15,9 +12,6 @@ This comprehensive guide covers the visual communication principles (color psych
 | **Purple** | Luxury, royalty, wisdom, sophistication, quality | High-end beauty lines and premium luxury products |
 | **Black** | Luxury, authority, sophistication, power, seriousness | Premium chocolates, specialty coffee, and high-end luxury goods |
 | **White** | Cleanliness, simplicity, purity, openness | Minimalist packaging signaling clean, pure, and minimally processed foods
-
- |
-
 ### Visual Case Studies from the FOPL Infographic
 
 * **Case A — Brand Color Consistency:** Contrasts consistent color branding (e.g., Coca-Cola's signature red vs. Fanta's vibrant orange) against inconsistent color palettes on snack packaging, showing how color consistency reinforces instant recognition.
