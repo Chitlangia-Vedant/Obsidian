@@ -295,10 +295,6 @@ flowchart TD
 4. The player downloads the highest-quality segment that the network can support.
 5. If bandwidth decreases, the player automatically switches to a lower bitrate.
 6. If bandwidth improves, it switches back to a higher-quality stream.
-
----
----
-
 # UNIT II: 2D Computer Graphics
 
 ## 1. 2D Graphics Primitives
