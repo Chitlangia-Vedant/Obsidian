@@ -60,7 +60,7 @@ A **Multimedia System** is a combination of hardware and software that creates, 
 **Multimedia Architecture** defines the end-to-end structural flow of how system components interact to capture, process, store, transmit, and present media[cite: 17].
 
 ```mermaid
-flowchart LR
+flowchart TD
     A["<b>1. Capture / Input</b><br/>Camera, Mic, Scanner"] --> B["<b>2. Processing</b><br/>CPU, GPU, Software"]
     B --> C["<b>3. Storage</b><br/>SSD, HDD, Cloud"]
     C --> D["<b>4. Network</b><br/>Internet / Wi-Fi"]
@@ -130,15 +130,15 @@ $$\text{File Size (bytes)} = \frac{\text{Width} \times \text{Height} \times \tex
 ---
 
 ## 10. Image File Formats
-| Format | Full Form | Compression | Transparency | Animation | Best Use Cases |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **JPEG / JPG** | Joint Photographic Experts Group | Lossy | No | No | Mobile/web/social photographs (small size, rich color) |
-| **PNG** | Portable Network Graphics | Lossless | Yes (Alpha) | No | Logos, icons, screenshots, sharp text/graphics |
-| **GIF** | Graphics Interchange Format | Lossless (256 colors) | Yes (Basic) | Yes | Short looping animations, reaction memes, simple icons |
-| **TIFF** | Tagged Image File Format | Lossless / Uncompressed | Yes | No | Pro printing, archival scans, medical imaging (large files) |
-| **SVG** | Scalable Vector Graphics | Vector (XML/Math) | Yes | Yes | Infinitely scalable logos, icons, maps, diagrams, banners |
-| **WebP** | Web Picture (Google) | Lossy & Lossless | Yes | Yes | Fast-loading web/e-commerce images (smaller than JPEG/PNG) |
-| **AVIF** *(Next-Gen)* | AV1 Image File Format | Lossy & Lossless | Yes | Yes | Future-proof web photos, HDR, smaller than WebP |[cite: 55, 56, 58, 60, 62, 64, 66, 68, 69]
+| Format                | Full Form                        | Compression             | Transparency | Animation | Best Use Cases                                              |
+| :-------------------- | :------------------------------- | :---------------------- | :----------- | :-------- | :---------------------------------------------------------- |
+| **JPEG / JPG**        | Joint Photographic Experts Group | Lossy                   | No           | No        | Mobile/web/social photographs (small size, rich color)      |
+| **PNG**               | Portable Network Graphics        | Lossless                | Yes (Alpha)  | No        | Logos, icons, screenshots, sharp text/graphics              |
+| **GIF**               | Graphics Interchange Format      | Lossless (256 colors)   | Yes (Basic)  | Yes       | Short looping animations, reaction memes, simple icons      |
+| **TIFF**              | Tagged Image File Format         | Lossless / Uncompressed | Yes          | No        | Pro printing, archival scans, medical imaging (large files) |
+| **SVG**               | Scalable Vector Graphics         | Vector (XML/Math)       | Yes          | Yes       | Infinitely scalable logos, icons, maps, diagrams, banners   |
+| **WebP**              | Web Picture (Google)             | Lossy & Lossless        | Yes          | Yes       | Fast-loading web/e-commerce images (smaller than JPEG/PNG)  |
+| **AVIF** *(Next-Gen)* | AV1 Image File Format            | Lossy & Lossless        | Yes          | Yes       | Future-proof web photos, HDR, smaller than WebP             |
 
 ---
 
@@ -158,11 +158,11 @@ Measures the amplitude of a continuous sound wave at regular time intervals (**S
 ### 11.2 Quantization
 Rounds each sampled amplitude to the nearest available discrete digital level (**Bit Depth** determines the number of levels: $2^n$, e.g., 3-bit $= 8$ levels, 16-bit $= 65,536$ levels). Creates a staircase approximation of the smooth wave[cite: 79, 80, 82].
 
-| Feature | Sampling | Quantization |
-| :--- | :--- | :--- |
-| **Axis** | Time axis ($t$) | Amplitude axis ($A$) |
-| **Role** | Determines *when* to measure | Determines *what value* to store |
-| **Resolution** | Time/frequency resolution (e.g., 44.1 kHz) | Amplitude/dynamic range (e.g., 16-bit) |[cite: 83]
+| Feature        | Sampling                                   | Quantization                           |
+| :------------- | :----------------------------------------- | :------------------------------------- |
+| **Axis**       | Time axis ($t$)                            | Amplitude axis ($A$)                   |
+| **Role**       | Determines *when* to measure               | Determines *what value* to store       |
+| **Resolution** | Time/frequency resolution (e.g., 44.1 kHz) | Amplitude/dynamic range (e.g., 16-bit) |
 
 ### 11.3 Audio Bit Rate
 Number of bits processed or transmitted per second (**bps, kbps, Mbps**)[cite: 84].
@@ -171,23 +171,24 @@ Number of bits processed or transmitted per second (**bps, kbps, Mbps**)[cite: 8
 
 ### 11.4 Audio Channels
 Separate sound streams routed to distinct speakers[cite: 86]:
-| Type | Channels | Purpose / Example |
-| :--- | :--- | :--- |
-| **Mono** | 1 | Identical sound across all speakers (lecture recording, railway PA) |
-| **Stereo** | 2 (Left & Right) | Left-right spatial separation (music, headphones) |
-| **5.1 Surround** | 5 + 1 LFE (Subwoofer) | Front L/R, Center, Surround L/R + deep bass (movies, home theater) |
-| **7.1 Surround** | 7 + 1 LFE | Enhanced directional positioning (gaming, home theater) |[cite: 86, 87, 88, 89]
+
+| Type             | Channels              | Purpose / Example                                                   |                        |
+| :--------------- | :-------------------- | :------------------------------------------------------------------ | ---------------------- |
+| **Mono**         | 1                     | Identical sound across all speakers (lecture recording, railway PA) |                        |
+| **Stereo**       | 2 (Left & Right)      | Left-right spatial separation (music, headphones)                   |                        |
+| **5.1 Surround** | 5 + 1 LFE (Subwoofer) | Front L/R, Center, Surround L/R + deep bass (movies, home theater)  |                        |
+| **7.1 Surround** | 7 + 1 LFE             | Enhanced directional positioning (gaming, home theater)             | [cite: 86, 87, 88, 89] |
 
 ### 11.5 Audio File Formats
-| Format | Type / Compression | Key Characteristics & Use Cases |
-| :--- | :--- | :--- |
-| **WAV** | Uncompressed (PCM) | Studio-grade quality, huge file size; used for recording, editing, mixing |
-| **MP3** | Lossy (MPEG-1 Layer III) | Small size (e.g., 50 MB WAV $\rightarrow$ ~5 MB MP3), universal compatibility; music/podcasts |
-| **FLAC** | Lossless | Exact original quality, smaller than WAV; music archiving & audiophiles |
-| **AAC** | Lossy (Advanced Audio Coding) | Better quality than MP3 at same bitrate; YouTube, streaming, mobile |
-| **OGG (Vorbis)** | Lossy (Open-source container/codec) | Royalty-free, compact; widely used for game audio and web |
-| **M4A** | Container (MPEG-4 Audio) | Typically holds lossy AAC or lossless ALAC; Apple ecosystem, phone voice memos |
-| **MIDI** | Musical Instructions (Not audio) | Stores note pitch, timing, duration, and instrument commands; tiny & fully editable |[cite: 90, 91, 92, 93, 94, 95, 96, 97]
+| Format           | Type / Compression                  | Key Characteristics & Use Cases                                                               |
+| :--------------- | :---------------------------------- | :-------------------------------------------------------------------------------------------- |
+| **WAV**          | Uncompressed (PCM)                  | Studio-grade quality, huge file size; used for recording, editing, mixing                     |
+| **MP3**          | Lossy (MPEG-1 Layer III)            | Small size (e.g., 50 MB WAV $\rightarrow$ ~5 MB MP3), universal compatibility; music/podcasts |
+| **FLAC**         | Lossless                            | Exact original quality, smaller than WAV; music archiving & audiophiles                       |
+| **AAC**          | Lossy (Advanced Audio Coding)       | Better quality than MP3 at same bitrate; YouTube, streaming, mobile                           |
+| **OGG (Vorbis)** | Lossy (Open-source container/codec) | Royalty-free, compact; widely used for game audio and web                                     |
+| **M4A**          | Container (MPEG-4 Audio)            | Typically holds lossy AAC or lossless ALAC; Apple ecosystem, phone voice memos                |
+| **MIDI**         | Musical Instructions (Not audio)    | Stores note pitch, timing, duration, and instrument commands; tiny & fully editable           |
 
 ### 11.6 Audio Compression
 Reduces audio file size for efficient storage and streaming (e.g., WhatsApp voice messages, Spotify/YouTube streaming)[cite: 98, 103, 104]:
@@ -224,14 +225,14 @@ The amount of video data transmitted or stored per second (typically measured in
   * *Compression vs. Codec:* Compression is the *process* of shrinking data; the codec is the *tool/system* executing it[cite: 131].
 
 #### Popular Video Codecs
-| Codec | Key Features & Common Uses |
-| :--- | :--- |
-| **H.264 / AVC** | Universal compatibility; HD streaming, cameras, video conferencing (Zoom) |
-| **H.265 / HEVC** | Higher efficiency than H.264; 4K/UHD video, modern smartphone recording |
-| **VP9** | Open-source codec by Google; web browsers and YouTube streaming |
-| **AV1** | Royalty-free, next-gen high efficiency (AOMedia); Netflix/modern web streaming |
-| **MPEG-2** | Legacy standard for DVDs and older digital TV broadcasts |
-| **VVC / H.266** | Latest ultra-efficient standard designed for 4K/8K delivery |[cite: 119, 129]
+| Codec            | Key Features & Common Uses                                                     |
+| :--------------- | :----------------------------------------------------------------------------- |
+| **H.264 / AVC**  | Universal compatibility; HD streaming, cameras, video conferencing (Zoom)      |
+| **H.265 / HEVC** | Higher efficiency than H.264; 4K/UHD video, modern smartphone recording        |
+| **VP9**          | Open-source codec by Google; web browsers and YouTube streaming                |
+| **AV1**          | Royalty-free, next-gen high efficiency (AOMedia); Netflix/modern web streaming |
+| **MPEG-2**       | Legacy standard for DVDs and older digital TV broadcasts                       |
+| **VVC / H.266**  | Latest ultra-efficient standard designed for 4K/8K delivery                    |
 
 ### 12.5 Video Compression
 Raw video is massive (e.g., 1080p at 30 FPS processes $1920 \times 1080 \times 30$ pixels/sec; a 2 GB camera clip shrinks to ~100 MB on WhatsApp)[cite: 110, 123]. Modern codecs use **Inter-Frame (Temporal) Compression**—storing changes/motion vectors rather than deleting frames—with three frame types[cite: 114, 124, 125]:
@@ -243,15 +244,15 @@ Raw video is massive (e.g., 1080p at 30 FPS processes $1920 \times 1080 \times 3
 ---
 
 ## 13. Lossy vs. Lossless Compression
-| Feature | Lossless Compression | Lossy Compression |
-| :--- | :--- | :--- |
-| **Data Preservation** | Exact original data is fully reconstructed | Permanently discards less-noticeable perceptual data |
-| **File Size Reduction** | Moderate | Very High (much smaller files) |
-| **Quality** | 100% original quality (no artifacts) | Slight to noticeable degradation (worse on repeated saves) |
-| **Image Examples** | PNG, TIFF, GIF | JPEG/JPG, WebP (lossy) |
-| **Audio Examples** | FLAC, ALAC | MP3, AAC, Ogg Vorbis |
-| **Video Examples** | Lossless archival/studio codecs | H.264, H.265, VP9, AV1 |
-| **Best For** | Archiving, editing, medical/legal files | Streaming, web delivery, messaging, everyday sharing |[cite: 40, 41, 42, 99, 100, 132]
+| Feature                 | Lossless Compression                       | Lossy Compression                                          |
+| :---------------------- | :----------------------------------------- | :--------------------------------------------------------- |
+| **Data Preservation**   | Exact original data is fully reconstructed | Permanently discards less-noticeable perceptual data       |
+| **File Size Reduction** | Moderate                                   | Very High (much smaller files)                             |
+| **Quality**             | 100% original quality (no artifacts)       | Slight to noticeable degradation (worse on repeated saves) |
+| **Image Examples**      | PNG, TIFF, GIF                             | JPEG/JPG, WebP (lossy)                                     |
+| **Audio Examples**      | FLAC, ALAC                                 | MP3, AAC, Ogg Vorbis                                       |
+| **Video Examples**      | Lossless archival/studio codecs            | H.264, H.265, VP9, AV1                                     |
+| **Best For**            | Archiving, editing, medical/legal files    | Streaming, web delivery, messaging, everyday sharing       |
 
 ---
 
@@ -267,20 +268,20 @@ Raw video is massive (e.g., 1080p at 30 FPS processes $1920 \times 1080 \times 3
 ## 15. Principles of Animation
 Developed by Disney animators Ollie Johnston and Frank Thomas (*The Illusion of Life*), the **12 Principles of Animation** make motion feel natural, expressive, and believable[cite: 140]:
 
-| # | Principle | Core Concept & Purpose | Simple Example |
-| :--- | :--- | :--- | :--- |
-| **1** | **Squash & Stretch** | Deforms shape on impact/speed while keeping volume to show weight & flexibility | Bouncing ball squashing on floor; character compressing before jumping |
-| **2** | **Anticipation** | Small preparatory move before the main action to build power & cue the viewer | Pulling arm back before throwing; bending knees before jumping |
-| **3** | **Staging** | Composing camera, lighting, and pose to clearly direct viewer focus | Spotlighting a glowing treasure chest; framing the speaking teacher |
-| **4** | **Straight Ahead & Pose-to-Pose** | *Straight Ahead:* frame-by-frame (fluid/spontaneous); *Pose-to-Pose:* key poses first then in-betweens (controlled) | Flowing river (Straight Ahead) vs. person sitting on a chair (Pose-to-Pose) |
-| **5** | **Follow Through & Overlapping Action** | Loose parts keep moving after main body stops (*Follow Through*) and limbs move at staggered times (*Overlapping*) | Hair, clothes, and scarf swinging forward after a runner stops |
-| **6** | **Slow In & Slow Out** | Gradual acceleration and deceleration (ease-in/ease-out) avoiding robotic linear spacing | Car starting slowly, speeding up, and braking smoothly |
-| **7** | **Arc** | Natural organic movements follow curved trajectories rather than rigid straight lines | Waving hand, swinging arm, thrown ball |
-| **8** | **Secondary Action** | Supporting movement that adds personality without distracting from the primary action | Walking (primary) while swinging arms, smiling, or looking down sadly |
-| **9** | **Timing** | Number of frames used for an action controls speed, perceived weight, and mood | Lifting a heavy box slowly vs. an empty box quickly |
-| **10** | **Exaggeration** | Pushing poses or expressions beyond realism to amplify clarity and emotion | Wide-eyed cartoon shock or huge leap |
-| **11** | **Solid Drawing** | Giving 2D/3D forms consistent 3D volume, anatomy, gravity, and balance | Leaning sideways to counterbalance a heavy duffel bag |
-| **12** | **Appeal** | Memorable, engaging silhouette, shapes, colors, and expressive features (even for villains) | Distinct stylized character proportions and expressive eyes |[cite: 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 167]
+| #      | Principle                               | Core Concept & Purpose                                                                                              | Simple Example                                                              |
+| :----- | :-------------------------------------- | :------------------------------------------------------------------------------------------------------------------ | :-------------------------------------------------------------------------- |
+| **1**  | **Squash & Stretch**                    | Deforms shape on impact/speed while keeping volume to show weight & flexibility                                     | Bouncing ball squashing on floor; character compressing before jumping      |
+| **2**  | **Anticipation**                        | Small preparatory move before the main action to build power & cue the viewer                                       | Pulling arm back before throwing; bending knees before jumping              |
+| **3**  | **Staging**                             | Composing camera, lighting, and pose to clearly direct viewer focus                                                 | Spotlighting a glowing treasure chest; framing the speaking teacher         |
+| **4**  | **Straight Ahead & Pose-to-Pose**       | *Straight Ahead:* frame-by-frame (fluid/spontaneous); *Pose-to-Pose:* key poses first then in-betweens (controlled) | Flowing river (Straight Ahead) vs. person sitting on a chair (Pose-to-Pose) |
+| **5**  | **Follow Through & Overlapping Action** | Loose parts keep moving after main body stops (*Follow Through*) and limbs move at staggered times (*Overlapping*)  | Hair, clothes, and scarf swinging forward after a runner stops              |
+| **6**  | **Slow In & Slow Out**                  | Gradual acceleration and deceleration (ease-in/ease-out) avoiding robotic linear spacing                            | Car starting slowly, speeding up, and braking smoothly                      |
+| **7**  | **Arc**                                 | Natural organic movements follow curved trajectories rather than rigid straight lines                               | Waving hand, swinging arm, thrown ball                                      |
+| **8**  | **Secondary Action**                    | Supporting movement that adds personality without distracting from the primary action                               | Walking (primary) while swinging arms, smiling, or looking down sadly       |
+| **9**  | **Timing**                              | Number of frames used for an action controls speed, perceived weight, and mood                                      | Lifting a heavy box slowly vs. an empty box quickly                         |
+| **10** | **Exaggeration**                        | Pushing poses or expressions beyond realism to amplify clarity and emotion                                          | Wide-eyed cartoon shock or huge leap                                        |
+| **11** | **Solid Drawing**                       | Giving 2D/3D forms consistent 3D volume, anatomy, gravity, and balance                                              | Leaning sideways to counterbalance a heavy duffel bag                       |
+| **12** | **Appeal**                              | Memorable, engaging silhouette, shapes, colors, and expressive features (even for villains)                         | Distinct stylized character proportions and expressive eyes                 |
 
 *Integrated Example (Bouncing Ball):* Combines Anticipation (hand dips) $\rightarrow$ Stretch (falling) $\rightarrow$ Squash (impact) $\rightarrow$ Timing & Slow In/Out (slower at peak) $\rightarrow$ Arc (parabolic bounce) $\rightarrow$ Follow Through[cite: 165].
 
