@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Math"
+patterns:
+  - "Sieve of Eratosthenes"
+classification: []
+---
 # [Sexy primes](https://www.codechef.com/problems/EXCG1806)
 
 **Description**

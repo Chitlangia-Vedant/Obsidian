@@ -1,5 +1,72 @@
-formulas:
-  Untitled: ""
+filters:
+  and:
+    - file.inFolder("DSA")
+    - file.ext == "md"
+    - not:
+        - file.inFolder("DSA/Theory")
+properties:
+  file.name:
+    displayName: Question
+  note.topics:
+    displayName: Topics
+  note.patterns:
+    displayName: Patterns
+  note.classification:
+    displayName: Classification
 views:
   - type: table
-    name: View 2
+    name: All Questions
+    order:
+      - file.name
+      - topics
+      - patterns
+      - classification
+    sort:
+      - property: classification
+        direction: DESC
+      - property: patterns
+        direction: DESC
+      - property: topics
+        direction: ASC
+  - type: table
+    name: Hard
+    filters:
+      and:
+        - if(note.classification, list(note.classification).contains("Hard"), false)
+    order:
+      - file.name
+      - topics
+      - patterns
+      - classification
+  - type: table
+    name: Unique
+    filters:
+      and:
+        - if(note.classification, list(note.classification).contains("Unique"), false)
+    order:
+      - file.name
+      - topics
+      - patterns
+      - classification
+  - type: table
+    name: Hard + Unique
+    filters:
+      and:
+        - if(note.classification, list(note.classification).contains("Hard"), false)
+        - if(note.classification, list(note.classification).contains("Unique"), false)
+    order:
+      - file.name
+      - topics
+      - patterns
+      - classification
+  - type: table
+    name: Hard or Unique
+    filters:
+      or:
+        - if(note.classification, list(note.classification).contains("Hard"), false)
+        - if(note.classification, list(note.classification).contains("Unique"), false)
+    order:
+      - file.name
+      - topics
+      - patterns
+      - classification

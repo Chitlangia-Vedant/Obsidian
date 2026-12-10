@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Dynamic Programming"
+patterns:
+  - "Divide and Conquer"
+  - "Dynamic Programming"
+  - "Kadane's Algorithm"
+classification: []
+---
 # [53. Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
 
 Given an integer array `nums`, find the subarray with the largest sum, and return _its sum_.

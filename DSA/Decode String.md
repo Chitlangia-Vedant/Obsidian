@@ -1,3 +1,12 @@
+---
+topics:
+  - "String"
+  - "Stack"
+patterns:
+  - "Recursion"
+  - "Stack"
+classification: []
+---
 # [394. Decode String](https://leetcode.com/problems/decode-string/)
 
 Given an encoded string, return its decoded string.

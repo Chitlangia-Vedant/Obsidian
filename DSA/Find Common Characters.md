@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Hashing"
+  - "Frequency Counting"
+classification: []
+---
 # [1002. Find Common Characters](https://leetcode.com/problems/find-common-characters/)
 
 Given a string array `words`, return _an array of all characters that show up in all strings within the_ `words` _(including duplicates)_. You may return the answer in **any order**.

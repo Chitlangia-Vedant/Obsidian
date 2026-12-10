@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Backtracking"
+  - "Bit Manipulation"
+patterns:
+  - "Backtracking"
+classification: []
+---
 # [78. Subsets](https://leetcode.com/problems/subsets/)
 
 Given an integer array `nums` of **unique** elements, return _all possible_ _subsets_ _(the power set)_.

@@ -1,3 +1,12 @@
+---
+topics:
+  - "Binary Tree"
+  - "Queue"
+patterns:
+  - "DFS"
+  - "BFS"
+classification: []
+---
 # [103. Binary Tree Zigzag Level Order Traversal](https://leetcode.com/problems/binary-tree-zigzag-level-order-traversal/)
 
 Given the `root` of a binary tree, return _the zigzag level order traversal of its nodes' values_. (i.e., from left to right, then right to left for the next level and alternate between).

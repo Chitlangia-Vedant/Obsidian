@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "String"
+  - "Dynamic Programming"
+  - "Knapsack Problem"
+  - "0-1 Knapsack"
+patterns:
+  - "Dynamic Programming"
+classification:
+  - "Unique"
+---
 # [474. Ones and Zeroes](https://leetcode.com/problems/ones-and-zeroes/)
 
 You are given an array of binary strings `strs` and two integers `m` and `n`.

@@ -1,3 +1,12 @@
+---
+topics:
+  - "Math"
+  - "Dynamic Programming"
+patterns:
+  - "Dynamic Programming"
+  - "Memoization"
+classification: []
+---
 # [70. Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
 
 You are climbing a staircase. It takes `n` steps to reach the top.

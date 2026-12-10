@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "String"
+  - "Sorting"
+  - "Counting"
+patterns:
+  - "Hashing"
+classification:
+  - "Unique"
+---
 # [1366. Rank Teams by Votes](https://leetcode.com/problems/rank-teams-by-votes/)
 
 In a special ranking system, each voter gives a rank from highest to lowest to all teams participating in the competition.

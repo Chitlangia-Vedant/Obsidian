@@ -1,3 +1,9 @@
+---
+topics:
+  - "Array"
+patterns: []
+classification: []
+---
 # [485. Max Consecutive Ones](https://leetcode.com/problems/max-consecutive-ones/)
 
 Given a binary array `nums`, return _the maximum number of consecutive_ `1`_'s in the array_.

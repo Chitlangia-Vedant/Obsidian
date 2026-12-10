@@ -1,3 +1,14 @@
+---
+topics:
+  - "Linked List"
+  - "Stack"
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+classification:
+  - "Unique"
+---
 # [114. Flatten Binary Tree to Linked List](https://leetcode.com/problems/flatten-binary-tree-to-linked-list/)
 
 Given the `root` of a binary tree, flatten the tree into a "linked list":

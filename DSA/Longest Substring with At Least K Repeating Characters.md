@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Divide and Conquer"
+  - "Sliding Window"
+classification: []
+---
 # [395. Longest Substring with At Least K Repeating Characters](https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters/)
 
 Given a string `s` and an integer `k`, return _the length of the longest substring of_ `s` _such that the frequency of each character in this substring is greater than or equal to_ `k`.

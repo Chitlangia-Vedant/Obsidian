@@ -1,3 +1,13 @@
+---
+topics:
+  - "Tree"
+  - "Binary Search Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "Binary Search"
+classification: []
+---
 # [700. Search in a Binary Search Tree](https://leetcode.com/problems/search-in-a-binary-search-tree/)
 
 You are given the `root` of a binary search tree (BST) and an integer `val`.

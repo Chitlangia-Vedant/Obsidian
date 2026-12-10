@@ -1,3 +1,16 @@
+---
+topics:
+  - "Array"
+  - "Math"
+  - "Enumeration"
+  - "Number Theory"
+  - "Primality Test"
+  - "Sieve Theory"
+  - "Prime Number Sieve"
+patterns:
+  - "Sieve of Eratosthenes"
+classification: []
+---
 # [204. Count Primes](https://leetcode.com/problems/count-primes/)
 
 Given an integer `n`, return _the number of prime numbers that are strictly less than_ `n`.

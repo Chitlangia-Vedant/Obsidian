@@ -1,3 +1,12 @@
+---
+topics:
+  - "String"
+  - "Dynamic Programming"
+patterns:
+  - "Dynamic Programming"
+classification:
+  - "Unique"
+---
 # [639. Decode Ways II](https://leetcode.com/problems/decode-ways-ii/)
 
 A message containing letters from `A-Z` can be **encoded** into numbers using the following mapping:

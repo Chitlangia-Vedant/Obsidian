@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Sorting"
+  - "Heap"
+patterns:
+  - "Divide and Conquer"
+  - "Quickselect"
+classification: []
+---
 # [215. Kth Largest Element in an Array](https://leetcode.com/problems/kth-largest-element-in-an-array/)
 
 Given an integer array `nums` and an integer `k`, return _the_ `kth` _largest element in the array_.

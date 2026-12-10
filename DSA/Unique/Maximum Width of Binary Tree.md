@@ -1,3 +1,13 @@
+---
+topics:
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "BFS"
+classification:
+  - "Unique"
+---
 # [662. Maximum Width of Binary Tree](https://leetcode.com/problems/maximum-width-of-binary-tree/)
 
 Given the `root` of a binary tree, return _the **maximum width** of the given tree_.

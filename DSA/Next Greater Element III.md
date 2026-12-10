@@ -1,3 +1,12 @@
+---
+topics:
+  - "Math"
+  - "String"
+patterns:
+  - "Two Pointers"
+  - "Next Permutation"
+classification: []
+---
 # [556. Next Greater Element III](https://leetcode.com/problems/next-greater-element-iii/)
 
 Given a positive integer `n`, find _the smallest integer which has exactly the same digits existing in the integer_ `n` _and is greater in value than_ `n`. If no such positive integer exists, return `-1`.

@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Lexicographical Comparison"
+classification: []
+---
 # [953. Verifying an Alien Dictionary](https://leetcode.com/problems/verifying-an-alien-dictionary/)
 
 In an alien language, surprisingly, they also use English lowercase letters, but possibly in a different `order`. The `order` of the alphabet is some permutation of lowercase letters.

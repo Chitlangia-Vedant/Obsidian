@@ -1,3 +1,13 @@
+---
+topics:
+  - "Bit Manipulation"
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "Binary Search"
+  - "DFS"
+classification: []
+---
 [222. Count Complete Tree Nodes](https://leetcode.com/problems/count-complete-tree-nodes/)
 
 Given the `root` of a **complete** binary tree, return the number of the nodes in the tree.

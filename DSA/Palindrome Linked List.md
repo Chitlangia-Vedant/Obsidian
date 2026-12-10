@@ -1,3 +1,13 @@
+---
+topics:
+  - "Linked List"
+  - "Stack"
+patterns:
+  - "Two Pointers"
+  - "Recursion"
+  - "Fast & Slow Pointers"
+classification: []
+---
 [234. Palindrome Linked List](https://leetcode.com/problems/palindrome-linked-list/)
 
 Given the `head` of a singly linked list, return `true` _if it is a_ _palindrome_ _or_ `false` _otherwise_.

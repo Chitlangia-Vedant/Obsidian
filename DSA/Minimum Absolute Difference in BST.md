@@ -1,3 +1,13 @@
+---
+topics:
+  - "Tree"
+  - "Binary Search Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "BFS"
+classification: []
+---
 # [530. Minimum Absolute Difference in BST](https://leetcode.com/problems/minimum-absolute-difference-in-bst/)
 
 Given the `root` of a Binary Search Tree (BST), return _the minimum absolute difference between the values of any two different nodes in the tree_.

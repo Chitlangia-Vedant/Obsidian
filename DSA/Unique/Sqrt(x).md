@@ -1,3 +1,12 @@
+---
+topics:
+  - "Math"
+patterns:
+  - "Binary Search"
+  - "Newton's Method"
+classification:
+  - "Unique"
+---
 [69. Sqrt(x)](https://leetcode.com/problems/sqrtx/)
 
 Given a non-negative integer `x`, return _the square root of_ `x` _rounded down to the nearest integer_. The returned integer should be **non-negative** as well.

@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Sorting"
+  - "Bucket Sort"
+  - "Ordered Set"
+patterns:
+  - "Sliding Window"
+  - "Hashing"
+classification:
+  - "Unique"
+---
 # [220. Contains Duplicate III](https://leetcode.com/problems/contains-duplicate-iii/)
 
 You are given an integer array `nums` and two integers `indexDiff` and `valueDiff`.

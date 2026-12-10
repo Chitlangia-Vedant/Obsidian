@@ -1,3 +1,12 @@
+---
+topics:
+  - "Math"
+  - "Dynamic Programming"
+patterns:
+  - "Dynamic Programming"
+  - "Memoization"
+classification: []
+---
 # [1137. N-th Tribonacci Number](https://leetcode.com/problems/n-th-tribonacci-number/)
 
 The Tribonacci sequence Tn is defined as follows: 

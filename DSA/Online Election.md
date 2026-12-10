@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Design"
+patterns:
+  - "Binary Search"
+classification: []
+---
 # [911. Online Election](https://leetcode.com/problems/online-election/)
 
 You are given two integer arrays `persons` and `times`. In an election, the `ith` vote was cast for `persons[i]` at time `times[i]`.

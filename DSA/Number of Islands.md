@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Union Find"
+  - "Matrix"
+  - "Graph"
+patterns:
+  - "DFS"
+  - "BFS"
+  - "Union Find"
+classification: []
+---
 # [200. Number of Islands](https://leetcode.com/problems/number-of-islands/)
 
 Given an `m x n` 2D binary grid `grid` which represents a map of `'1'`s (land) and `'0'`s (water), return _the number of islands_.

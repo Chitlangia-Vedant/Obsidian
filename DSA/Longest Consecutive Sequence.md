@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Union Find"
+patterns:
+  - "Union Find"
+classification: []
+---
 # [128. Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
 
 Given an unsorted array of integers `nums`, return _the length of the longest consecutive elements sequence._

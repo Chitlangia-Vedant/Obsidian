@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "Divide and Conquer"
+  - "DFS"
+classification: []
+---
 # [105. Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
 
 Given two integer arrays `preorder` and `inorder` where `preorder` is the preorder traversal of a binary tree and `inorder` is the inorder traversal of the same tree, construct and return _the binary tree_.

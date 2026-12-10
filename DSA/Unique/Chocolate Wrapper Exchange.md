@@ -1,3 +1,13 @@
+---
+topics:
+  - "Math"
+  - "Simulation"
+patterns:
+  - "Simulation"
+  - "Math"
+classification:
+  - "Unique"
+---
 # Problem Statement
 
 You are given `n` chocolate wrappers and an integer `m`. You can exchange exactly `m` wrappers for one additional chocolate. After eating that chocolate, you receive one wrapper back.

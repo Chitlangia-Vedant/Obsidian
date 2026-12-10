@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Bit Manipulation"
+  - "Pigeonhole Principle"
+patterns:
+  - "Two Pointers"
+  - "Binary Search"
+  - "Floyd's Cycle Finding Algorithm"
+  - "Hashing"
+classification: []
+---
 [287. Find the Duplicate Number](https://leetcode.com/problems/find-the-duplicate-number/)
 
 Given an array of integers `nums` containing `n + 1` integers where each integer is in the range `[1, n]` inclusive.

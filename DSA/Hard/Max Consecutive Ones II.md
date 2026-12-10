@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Dynamic Programming"
+patterns:
+  - "Dynamic Programming"
+  - "Sliding Window"
+classification:
+  - "Hard"
+---
 https://leetcode.com/problems/max-consecutive-ones-ii/ (LC Premium)
 https://www.lintcode.com/problem/883/description
 # Description

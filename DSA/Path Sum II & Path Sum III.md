@@ -1,3 +1,13 @@
+---
+topics:
+  - "Backtracking"
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "Backtracking"
+  - "DFS"
+classification: []
+---
 # [113. Path Sum II](https://leetcode.com/problems/path-sum-ii/)
 
 Given the `root` of a binary tree and an integer `targetSum`, return _all **root-to-leaf** paths where the sum of the node values in the path equals_ `targetSum`_. Each path should be returned as a list of the node **values**, not node references_.

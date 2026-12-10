@@ -1,3 +1,10 @@
+---
+topics:
+  - "Array"
+patterns:
+  - "Greedy"
+classification: []
+---
 [135. Candy](https://leetcode.com/problems/candy/)
 
 There are `n` children standing in a line.

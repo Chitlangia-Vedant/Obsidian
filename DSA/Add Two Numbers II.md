@@ -1,3 +1,12 @@
+---
+topics:
+  - "Linked List"
+  - "Math"
+  - "Stack"
+patterns:
+  - "Stack"
+classification: []
+---
 # [445. Add Two Numbers II](https://leetcode.com/problems/add-two-numbers-ii/)
 
 You are given two **non-empty** linked lists representing two non-negative integers. The most significant digit comes first and each of their nodes contains a single digit. Add the two numbers and return the sum as a linked list.

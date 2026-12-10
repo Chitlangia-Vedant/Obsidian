@@ -1,3 +1,17 @@
+---
+topics:
+  - "Math"
+  - "String"
+  - "Backtracking"
+  - "Greedy"
+  - "Number Theory"
+patterns:
+  - "Backtracking"
+  - "Greedy"
+  - "Digit DP"
+classification:
+  - "Hard"
+---
 [3348. Smallest Divisible Digit Product II](https://leetcode.com/problems/smallest-divisible-digit-product-ii/)
 
 You are given a string `num` which represents a **positive** integer, and an integer `t`.

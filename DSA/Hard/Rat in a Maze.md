@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Backtracking"
+  - "Matrix"
+  - "Graph"
+patterns:
+  - "Backtracking"
+  - "DFS"
+classification:
+  - "Hard"
+---
 # Rat in a Maze- All Variations: (8 Variations)
 
 Check for Possible Path in a 2D Matrix

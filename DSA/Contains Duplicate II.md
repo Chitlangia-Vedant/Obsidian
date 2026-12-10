@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+patterns:
+  - "Sliding Window"
+  - "Hashing"
+classification: []
+---
 # [219. Contains Duplicate II](https://leetcode.com/problems/contains-duplicate-ii/)
 
 Given an integer array `nums` and an integer `k`, return `true` _if there are two **distinct indices**_ `i` _and_ `j` _in the array such that_ `nums[i] == nums[j]` _and_ `abs(i - j) <= k`.

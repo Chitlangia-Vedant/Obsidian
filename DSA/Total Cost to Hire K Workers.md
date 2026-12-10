@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "Heap"
+  - "Simulation"
+patterns:
+  - "Two Pointers"
+  - "Greedy"
+  - "Heap Scheduling"
+classification: []
+---
 # [2462. Total Cost to Hire K Workers](https://leetcode.com/problems/total-cost-to-hire-k-workers/)
 
 You are given a **0-indexed** integer array `costs` where `costs[i]` is the cost of hiring the `ith` worker.

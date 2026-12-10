@@ -1,3 +1,12 @@
+---
+topics:
+  - "String"
+  - "Stack"
+  - "Simulation"
+patterns:
+  - "Two Pointers"
+classification: []
+---
 # [844. Backspace String Compare](https://leetcode.com/problems/backspace-string-compare/)
 
 Given two strings `s` and `t`, return `true` _if they are equal when both are typed into empty text editors_. `'#'` means a backspace character.

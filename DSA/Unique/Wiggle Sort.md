@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "Greedy"
+  - "Sorting"
+patterns:
+  - "Greedy"
+  - "Two Pointers"
+classification:
+  - "Unique"
+---
 https://leetcode.com/problems/wiggle-sort/description/ (LC Premium)
 
 https://www.lintcode.com/problem/508/description

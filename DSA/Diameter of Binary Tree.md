@@ -1,3 +1,12 @@
+---
+topics:
+  - "Tree"
+  - "Binary Tree"
+  - "Dynamic Programming on Trees"
+patterns:
+  - "DFS"
+classification: []
+---
 # [543. Diameter of Binary Tree](https://leetcode.com/problems/diameter-of-binary-tree/)
 
 Given the `root` of a binary tree, return _the length of the **diameter** of the tree_.

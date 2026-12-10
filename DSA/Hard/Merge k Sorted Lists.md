@@ -1,3 +1,15 @@
+---
+topics:
+  - "Linked List"
+  - "Heap"
+  - "Merge Sort"
+  - "Tournament Sort"
+patterns:
+  - "Divide and Conquer"
+  - "K-way Merge"
+classification:
+  - "Hard"
+---
 # [23. Merge k Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
 
 You are given an array of `k` linked-lists `lists`, each linked-list is sorted in ascending order.

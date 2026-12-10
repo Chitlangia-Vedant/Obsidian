@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "Linked List"
+patterns:
+  - "Hashing"
+classification:
+  - "Unique"
+---
 # [138. Copy List with Random Pointer](https://leetcode.com/problems/copy-list-with-random-pointer/)
 
 A linked list of length `n` is given such that each node contains an additional random pointer, which could point to any node in the list, or `null`.

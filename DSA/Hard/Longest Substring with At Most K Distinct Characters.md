@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Sliding Window"
+classification:
+  - "Hard"
+---
 https://leetcode.com/problems/longest-substring-with-at-most-k-distinct-characters/ (LC premium)
 https://www.lintcode.com/problem/386
 # 386 · Longest Substring with At Most K Distinct Characters

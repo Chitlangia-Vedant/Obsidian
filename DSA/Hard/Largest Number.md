@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "String"
+  - "Greedy"
+  - "Sorting"
+patterns:
+  - "Greedy"
+classification:
+  - "Hard"
+---
 # [179. Largest Number](https://leetcode.com/problems/largest-number/)
 
 Given a list of non-negative integers `nums`, arrange them such that they form the largest number and return it.

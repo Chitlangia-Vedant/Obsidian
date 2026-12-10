@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Sliding Window"
+classification:
+  - "Hard"
+---
 https://leetcode.com/problems/longest-substring-with-at-most-two-distinct-characters (LC Premium)
 https://www.lintcode.com/problem/928/
 # 928 · Longest Substring with At Most Two Distinct Characters

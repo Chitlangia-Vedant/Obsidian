@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Sorting"
+  - "Counting Sort"
+patterns:
+  - "Counting Sort"
+classification: []
+---
 [274. H-Index](https://leetcode.com/problems/h-index/)
 
 Given an array of integers `citations` where `citations[i]` is the number of citations a researcher received for their `ith` paper, return _the researcher's h-index_.

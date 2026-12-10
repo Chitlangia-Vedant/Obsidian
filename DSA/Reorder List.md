@@ -1,3 +1,12 @@
+---
+topics:
+  - "Linked List"
+  - "Stack"
+patterns:
+  - "Two Pointers"
+  - "Recursion"
+classification: []
+---
 # [143. Reorder List](https://leetcode.com/problems/reorder-list/)
 
 You are given the head of a singly linked-list. The list can be represented as:

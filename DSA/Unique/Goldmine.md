@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Dynamic Programming"
+  - "Matrix"
+patterns:
+  - "Dynamic Programming"
+classification:
+  - "Unique"
+---
 # Goldmine
 
 Given a gold mine of m x n dimensions.

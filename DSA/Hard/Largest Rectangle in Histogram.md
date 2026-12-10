@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Stack"
+  - "Range Query"
+patterns:
+  - "Monotonic Stack"
+classification:
+  - "Hard"
+---
 # [84. Largest Rectangle in Histogram](https://leetcode.com/problems/largest-rectangle-in-histogram/)
 
 Given an array of integers `heights` representing the histogram's bar height where the width of each bar is `1`, return _the area of the largest rectangle in the histogram_.

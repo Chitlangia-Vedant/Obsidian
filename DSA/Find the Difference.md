@@ -1,3 +1,14 @@
+---
+topics:
+  - "Hash Table"
+  - "String"
+  - "Bit Manipulation"
+  - "Sorting"
+patterns:
+  - "Hashing"
+  - "Bit Manipulation"
+classification: []
+---
 # [389. Find the Difference](https://leetcode.com/problems/find-the-difference/)
 
 You are given two strings `s` and `t`.

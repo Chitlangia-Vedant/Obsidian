@@ -1,3 +1,12 @@
+---
+topics:
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "BFS"
+classification: []
+---
 # [101. Symmetric Tree](https://leetcode.com/problems/symmetric-tree/)
 
 Given the `root` of a binary tree, _check whether it is a mirror of itself_ (i.e., symmetric around its center).

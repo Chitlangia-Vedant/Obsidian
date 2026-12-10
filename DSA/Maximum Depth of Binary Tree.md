@@ -1,3 +1,12 @@
+---
+topics:
+  - "Tree"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "BFS"
+classification: []
+---
 # [104. Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
 
 Given the `root` of a binary tree, return _its maximum depth_.

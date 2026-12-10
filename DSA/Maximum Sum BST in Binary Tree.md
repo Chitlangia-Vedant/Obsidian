@@ -1,3 +1,15 @@
+---
+topics:
+  - "Dynamic Programming"
+  - "Tree"
+  - "Binary Search Tree"
+  - "Binary Tree"
+  - "Dynamic Programming on Trees"
+patterns:
+  - "Dynamic Programming"
+  - "DFS"
+classification: []
+---
 # [1373. Maximum Sum BST in Binary Tree](https://leetcode.com/problems/maximum-sum-bst-in-binary-tree/)
 
 Given a **binary tree** `root`, return _the maximum sum of all keys of **any** sub-tree which is also a Binary Search Tree (BST)_.

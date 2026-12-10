@@ -1,3 +1,12 @@
+---
+topics:
+  - "String"
+  - "Dynamic Programming"
+patterns:
+  - "Dynamic Programming"
+classification:
+  - "Unique"
+---
 # [91. Decode Ways](https://leetcode.com/problems/decode-ways/)
 
 You have intercepted a secret message encoded as a string of numbers. The message is **decoded** via the following mapping:

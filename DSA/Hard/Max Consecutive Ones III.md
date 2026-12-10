@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+patterns:
+  - "Binary Search"
+  - "Sliding Window"
+  - "Prefix Sum"
+classification:
+  - "Hard"
+---
 # [1004. Max Consecutive Ones III](https://leetcode.com/problems/max-consecutive-ones-iii/)
 
 Given a binary array `nums` and an integer `k`, return _the maximum number of consecutive_ `1`_'s in the array if you can flip at most_ `k` `0`'s.

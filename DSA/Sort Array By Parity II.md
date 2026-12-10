@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Sorting"
+patterns:
+  - "Two Pointers"
+classification: []
+---
 # [922. Sort Array By Parity II](https://leetcode.com/problems/sort-array-by-parity-ii/)
 
 Given an array of integers `nums`, half of the integers in `nums` are **odd**, and the other half are **even**.

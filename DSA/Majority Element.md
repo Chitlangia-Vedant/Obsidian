@@ -1,3 +1,15 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Sorting"
+  - "Counting"
+patterns:
+  - "Divide and Conquer"
+  - "Boyer-Moore Majority Vote"
+  - "Hashing"
+classification: []
+---
 # [169. Majority Element](https://leetcode.com/problems/majority-element/)
 
 Given an array `nums` of size `n`, return _the majority element_.

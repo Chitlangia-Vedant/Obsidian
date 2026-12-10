@@ -1,3 +1,10 @@
+---
+topics:
+  - "Backtracking"
+patterns:
+  - "Backtracking"
+classification: []
+---
 [77. Combinations](https://leetcode.com/problems/combinations/)
 
 Given two integers `n` and `k`, return _all possible combinations of_ `k` _numbers chosen from the range_ `[1, n]`.

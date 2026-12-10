@@ -1,3 +1,15 @@
+---
+topics:
+  - "Hash Table"
+  - "Tree"
+  - "Sorting"
+  - "Binary Tree"
+patterns:
+  - "DFS"
+  - "BFS"
+classification:
+  - "Hard"
+---
 # [987. Vertical Order Traversal of a Binary Tree](https://leetcode.com/problems/vertical-order-traversal-of-a-binary-tree/)
 
 Given the `root` of a binary tree, calculate the **vertical order traversal** of the binary tree.

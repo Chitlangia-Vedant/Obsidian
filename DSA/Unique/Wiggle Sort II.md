@@ -1,3 +1,16 @@
+---
+topics:
+  - "Array"
+  - "Greedy"
+  - "Sorting"
+patterns:
+  - "Divide and Conquer"
+  - "Greedy"
+  - "Quickselect"
+  - "Two Pointers"
+classification:
+  - "Unique"
+---
 # [324. Wiggle Sort II](https://leetcode.com/problems/wiggle-sort-ii/)
 
 Given an integer array `nums`, reorder it such that `nums[0] < nums[1] > nums[2] < nums[3]...`.

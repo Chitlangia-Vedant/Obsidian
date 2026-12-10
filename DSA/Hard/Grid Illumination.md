@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Graph"
+patterns:
+  - "Hashing"
+classification:
+  - "Hard"
+---
 # [1001. Grid Illumination](https://leetcode.com/problems/grid-illumination/)
 
 There is a 2D `grid` of size `n x n` where each cell of this grid has a lamp that is initially **turned off**.

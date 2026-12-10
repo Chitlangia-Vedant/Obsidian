@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+patterns:
+  - "Frequency Counting"
+classification: []
+---
 # [575. Distribute Candies](https://leetcode.com/problems/distribute-candies/)
 
 Alice has `n` candies, where the `ith` candy is of type `candyType[i]`. Alice noticed that she started to gain weight, so she visited a doctor.

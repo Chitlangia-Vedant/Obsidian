@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "Linked List"
+patterns:
+  - "Two Pointers"
+  - "Floyd's Cycle Finding Algorithm"
+classification: []
+---
 # [142. Linked List Cycle II](https://leetcode.com/problems/linked-list-cycle-ii/)
 
 Given the `head` of a linked list, return _the node where the cycle begins. If there is no cycle, return_ `null`.

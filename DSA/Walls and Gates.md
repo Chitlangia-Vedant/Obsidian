@@ -1,3 +1,12 @@
+---
+topics:
+  - "Array"
+  - "Matrix"
+  - "Graph"
+patterns:
+  - "BFS"
+classification: []
+---
 #  [Walls and Gates](https://neetcode.io/solutions/walls-and-gates)
 
 You are given a m x n 2D grid initialized with these three possible values.

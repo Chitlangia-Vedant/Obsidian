@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Stack"
+patterns:
+  - "Monotonic Stack"
+classification: []
+---
 # [503. Next Greater Element II](https://leetcode.com/problems/next-greater-element-ii/)
 
 Given a circular integer array `nums` (i.e., the next element of `nums[nums.length - 1]` is `nums[0]`), return _the **next greater number** for every element in_ `nums`.

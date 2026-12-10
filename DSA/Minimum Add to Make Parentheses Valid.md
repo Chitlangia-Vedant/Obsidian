@@ -1,3 +1,14 @@
+---
+topics:
+  - "String"
+  - "Stack"
+  - "Greedy"
+  - "Bracket Sequences"
+patterns:
+  - "Greedy"
+  - "Stack"
+classification: []
+---
 [921. Minimum Add to Make Parentheses Valid](https://leetcode.com/problems/minimum-add-to-make-parentheses-valid/)
 
 A parentheses string is valid if and only if:

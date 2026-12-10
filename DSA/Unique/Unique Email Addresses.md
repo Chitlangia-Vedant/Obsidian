@@ -1,3 +1,13 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "String"
+patterns:
+  - "Hashing"
+classification:
+  - "Unique"
+---
 # [929. Unique Email Addresses](https://leetcode.com/problems/unique-email-addresses/)
 
 Every **valid email** consists of a **local name** and a **domain name**, separated by the `'@'` sign. Besides lowercase letters, the email may contain one or more `'.'` or `'+'`.

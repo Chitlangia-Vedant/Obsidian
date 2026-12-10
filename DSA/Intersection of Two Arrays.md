@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Sorting"
+patterns:
+  - "Two Pointers"
+  - "Binary Search"
+  - "Hashing"
+classification: []
+---
 # [349. Intersection of Two Arrays](https://leetcode.com/problems/intersection-of-two-arrays/)
 
 Given two integer arrays `nums1` and `nums2`, return _an array of their intersection_. Each element in the result must be **unique** and you may return the result in **any order**.

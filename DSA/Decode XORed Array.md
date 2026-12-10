@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Bit Manipulation"
+patterns:
+  - "Bit Manipulation"
+classification: []
+---
 # [1720. Decode XORed Array](https://leetcode.com/problems/decode-xored-array/)
 
 There is a **hidden** integer array `arr` that consists of `n` non-negative integers.

@@ -1,3 +1,13 @@
+---
+topics:
+  - "String"
+  - "Dynamic Programming"
+  - "Longest Common Subsequence"
+patterns:
+  - "Dynamic Programming"
+classification:
+  - "Unique"
+---
 [1143. Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
 
 Given two strings `text1` and `text2`, return _the length of their longest **common subsequence**._ If there is no **common subsequence**, return `0`.

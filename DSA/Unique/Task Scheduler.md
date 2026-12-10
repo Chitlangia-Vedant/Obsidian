@@ -1,3 +1,17 @@
+---
+topics:
+  - "Array"
+  - "Hash Table"
+  - "Greedy"
+  - "Sorting"
+  - "Heap"
+  - "Counting"
+patterns:
+  - "Greedy"
+  - "Heap Scheduling"
+classification:
+  - "Unique"
+---
 # [621. Task Scheduler](https://leetcode.com/problems/task-scheduler/)
 
 You are given an array of CPU `tasks`, each labeled with a letter from A to Z, and a number `n`. Each CPU interval can be idle or allow the completion of one task. Tasks can be completed in any order, but there's a constraint: there has to be a gap of **at least** `n` intervals between two tasks with the same label.

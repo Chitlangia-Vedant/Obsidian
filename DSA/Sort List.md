@@ -1,3 +1,14 @@
+---
+topics:
+  - "Linked List"
+  - "Sorting"
+  - "Merge Sort"
+patterns:
+  - "Two Pointers"
+  - "Divide and Conquer"
+  - "Merge Sort"
+classification: []
+---
 # [148. Sort List](https://leetcode.com/problems/sort-list/)
 
 Given the `head` of a linked list, return _the list after sorting it in **ascending order**_.

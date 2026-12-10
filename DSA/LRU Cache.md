@@ -1,3 +1,12 @@
+---
+topics:
+  - "Hash Table"
+  - "Linked List"
+  - "Design"
+  - "Doubly Linked List"
+patterns: []
+classification: []
+---
 # [146. LRU Cache](https://leetcode.com/problems/lru-cache/)
 
 Design a data structure that follows the constraints of a **[Least Recently Used (LRU) cache](https://en.wikipedia.org/wiki/Cache_replacement_policies#LRU)**.

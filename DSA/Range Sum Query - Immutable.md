@@ -1,3 +1,11 @@
+---
+topics:
+  - "Array"
+  - "Design"
+patterns:
+  - "Prefix Sum"
+classification: []
+---
 # [303. Range Sum Query - Immutable](https://leetcode.com/problems/range-sum-query-immutable/)
 
 Given an integer array `nums`, handle multiple queries of the following type:

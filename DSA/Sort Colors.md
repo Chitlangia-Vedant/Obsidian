@@ -1,3 +1,14 @@
+---
+topics:
+  - "Array"
+  - "Sorting"
+  - "Quicksort"
+  - "Bubble Sort"
+patterns:
+  - "Two Pointers"
+  - "Dutch National Flag"
+classification: []
+---
 # [75. Sort Colors](https://leetcode.com/problems/sort-colors/)
 
 Given an array `nums` with `n` objects colored red, white, or blue, sort them **[in-place](https://en.wikipedia.org/wiki/In-place_algorithm)** so that objects of the same color are adjacent, with the colors in the order red, white, and blue.
