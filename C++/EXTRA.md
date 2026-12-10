@@ -18,9 +18,6 @@ Most operators in C++ just use their operands to calculate a return value. For e
 Some operators have additional behaviors. An operator (or function) that has some observable effect beyond producing a return value is said to have a **side effect**. For example, when `x = 5` is evaluated, the assignment operator has the side effect of assigning the value `5` to variable `x`. The changed value of `x` is observable (e.g. by printing the value of `x`) even after the operator has finished executing. `std::cout << 5` has the side effect of printing `5` to the console. We can observe the fact that `5` has been printed to the console even after `std::cout << 5` has finished executing.
 
 Operators with side effects are usually called for the behavior of the side effect rather than for the return value (if any) those operators produce.
-
-
-
 ## Status Code
 The C++ standard only defines the meaning of 3 status codes: 0, EXIT_SUCCESS, and EXIT_FAILURE. 0 and EXIT_SUCCESS both mean the program executed successfully. EXIT_FAILURE means the program did not execute successfully.
 EXIT_SUCCESS and EXIT_FAILURE are preprocessor macros defined in the \<cstdlib> header:
@@ -101,8 +98,6 @@ Much like an integer can vary in size depending on the system, `std::size_t` a
 Therefore, any object with a size (in bytes) larger than the largest value an object of type `std::size_t` can hold is considered ill-formed (and will cause a compile error).
 
 For example, the range of a 4-byte unsigned integral type is 0 to 4,294,967,295. Assuming `std::size_t` is 4 bytes in size, then an object of type `std::size_t` can hold an integral value from 0 to 4,294,967,295. This means the largest object creatable on such a system is 4,294,967,295 bytes (and calling `sizeof` on that object would return exactly 4,294,967,295).
-
-
 ## Output manipulators
 
 We can override the default precision that std::cout shows by using an `output manipulator` function named `std::setprecision()`. **Output manipulators** alter how data is output, and are defined in the _iomanip_ header.
