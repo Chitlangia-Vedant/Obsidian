@@ -1,9 +1,9 @@
 ---
 topics:
-  - "Array"
-  - "Sorting"
+  - Array
+  - Sorting
 patterns:
-  - "Two Pointers"
+  - Two Pointers
 classification: []
 ---
 # [15. 3Sum](https://leetcode.com/problems/3sum/)

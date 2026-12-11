@@ -22,12 +22,16 @@ views:
       - patterns
       - classification
     sort:
+      - property: file.name
+        direction: ASC
       - property: classification
         direction: DESC
       - property: patterns
         direction: DESC
-      - property: topics
-        direction: ASC
+    columnSize:
+      file.name: 190
+      note.topics: 243
+      note.patterns: 232
   - type: table
     name: Hard
     filters:
