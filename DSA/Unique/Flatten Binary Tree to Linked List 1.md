@@ -40,4 +40,39 @@ Given the `root` of a binary tree, flatten the tree into a "linked list":
 
 **Follow up:** Can you flatten the tree in-place (with `O(1)` extra space)?
 
-# Solution 1
+# Solution 1: Brute Force
+1. Pre-Order Traverse the Binary Tree 
+2. Make a new Linked List() 
+# Solution 1 (My Code)
+```cpp
+/**
+ * Definition for a binary tree node.
+ * struct TreeNode {
+ *     int val;
+ *     TreeNode *left;
+ *     TreeNode *right;
+ *     TreeNode() : val(0), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x) : val(x), left(nullptr), right(nullptr) {}
+ *     TreeNode(int x, TreeNode *left, TreeNode *right) : val(x), left(left), right(right) {}
+ * };
+ */
+class Solution {
+public:
+   
+    TreeNode* flatten(TreeNode* root) {
+        TreeNode* curr=root;
+        if(root==nullptr) return root;
+        if(root->left!=nullptr){
+            curr=flatten(root->left);
+            curr->right=root->right;
+            root->right=root->left;
+            root->left=nullptr; 
+        }
+
+        if(curr->right!=nullptr){
+            curr=flatten(curr->right);
+        }
+        return curr;
+    }
+};
+```
