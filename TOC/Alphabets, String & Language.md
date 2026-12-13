@@ -30,3 +30,12 @@ E.g. X=0111 Y=100 XY=0111100 YX=1000111
 E.g. $w=a_{1}a_{2}\dots a_{n}$ $w^r=a_{n}a_{n-1}\dots a_{1}$
 
 **Substring**:
+E.g. w=abc
+Substring=a,b,c,ab,bc,abc
+
+**Power**
+If 'w' is a string then $w^n$ stands for the string obtained by repeating w, n- times
+E.g. w=abc $w^3$=abcabcabc $w^0=\epsilon$ 
+
+**Star Closure**: Ser of all strings over alphabet $\sum$ including the empty is denoted by $\sum^*$ 
+E.g. $\sum$={a} $\sum=\{\}$  
