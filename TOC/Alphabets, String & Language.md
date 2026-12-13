@@ -20,4 +20,13 @@ E.g. w=abc,w=10101
 - Suffix is any no. of trailing string
 
 E.g. w=abc
-- Prefix: $\epsilon$ 
+- Prefix: $\epsilon$, a, ab, abc
+- Suffix: $\epsilon$, c, bc, abc
+
+**Concatenation**: Formed by writing the first followed by the second without any interleaving space 
+E.g. X=0111 Y=100 XY=0111100 YX=1000111
+
+**Reverse of String**: 
+E.g. $w=a_{1}a_{2}\dots a_{n}$ $w^r=a_{n}a_{n-1}\dots a_{1}$
+
+**Substring**:
