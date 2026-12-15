@@ -23,12 +23,18 @@ Production rule specify how the grammar transforms one string into another & thr
 
 # Chomsky Hierarchy of Grammar
 ## Type 0 (Unrestricted Grammar)
-
-a -> b
-a cannot be $\epsilon$
-
-## Type 1 (Context sensitive Grammar)
 $$
-a \to b
-|a|
+a \to b\\
+a != \epsilon
 $$
+
+## Type 1 (Context Sensitive Grammar)
+$$
+a \to b\\
+|a| \leq |b|\\
+b \neq \epsilon\\
+\\
+A_{1}AA_{2} \to A_{1}BA_{2}
+$$
+## Type 2 (Context Free Grammer)
+A
