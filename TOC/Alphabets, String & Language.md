@@ -38,4 +38,20 @@ If 'w' is a string then $w^n$ stands for the string obtained by repeating w, n- 
 E.g. w=abc $w^3$=abcabcabc $w^0=\epsilon$ 
 
 **Star Closure**: Ser of all strings over alphabet $\sum$ including the empty is denoted by $\sum^*$ 
-E.g. $\sum$={a} $\sum=\{\}$  
+E.g. $\sum=\{a\}$ $\sum^*=\{\epsilon,a,aa,aaa,aaaa\dots\}$  
+
+$\sum^+=\sum^*-\{\epsilon\}$
+
+# Languages
+Any set of string over an alphabet $\sum$ is called a language.
+
+- $\phi$ empty set, language with zero members.
+	- $\phi = \{\}$
+- $\{\epsilon\}$ set containing empty string, language with one string
+
+Complement: $L'=\sum^*-L$
+Reverse: $L^R=\{w^R:w \in L \}$
+Concatenation: $L_{1}L_{2}=\{xy:x \in L_{1},y\in L_{2}\}$
+Star closure: $L^*=L^0 \cup L^1 \cup L^2\dots$
+Positive closure: $L^*=L^1 \cup L^2\dots$
+
