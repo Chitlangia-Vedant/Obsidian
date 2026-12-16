@@ -1,9 +1,8 @@
 ---
 topics:
-  - "Array"
-  - "Bit Manipulation"
+  - Array
 patterns:
-  - "Bit Manipulation"
+  - Bit Manipulation
 classification: []
 ---
  # [136. Single Number](https://leetcode.com/problems/single-number/)

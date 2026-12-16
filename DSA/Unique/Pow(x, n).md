@@ -34,6 +34,14 @@ Implement [pow(x, n)](http://www.cplusplus.com/reference/valarray/pow/), which c
 - Either `x` is not zero or `n > 0`.
 - `-104 <= xn <= 104`
 
+```cpp
+class Solution {
+public:
+    double myPow(double x, int n) {
+        
+    }
+};
+```
 # Solution 1
 We can solve this problem by multiplying x by n times  
 ## Example
