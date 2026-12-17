@@ -35,3 +35,22 @@ Where:
 	- The value of integer.
 4. **string:**
 	- The string itself.
+# Difficulties
+1. Certain lang do not have any reserved words.
+	- e.g. `while`, `do`, `else`, `if` etc. are reserved in C but not in PL/1.
+2. In FORTRAN, some keywords are context-dependent.
+
+Example:
+```fortran
+   DO 10 l = 10.86, [DO 1 l: Identifier]
+```
+
+```fortran
+   DO 10 l = 10, 86, [DO: Keyword]
+```
+
+Blanks are not significant in FORTRAN & can appear in middle of identifiers, but not in C.
+
+3. LA cannot catch any significant error except for simple errors such as illegal symbol etc.
+	- In such cases, LA skips characters in the input until a well-formed token is found.
+
