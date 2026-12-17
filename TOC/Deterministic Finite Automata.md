@@ -24,4 +24,4 @@ i) $\delta(q,\epsilon)=q$
 ii) $\delta(q,\omega a)=\delta(\delta(q,\omega),a)$
 iii) $\delta(q,a\omega)=\delta(\delta(q,a),\omega)$
 
-**NOTE**: A language is a regular set or regular if it is the set accepted by some finite automata.
+NOTE: A language is a regular set or regular if it is the set accepted by some finite automata.
